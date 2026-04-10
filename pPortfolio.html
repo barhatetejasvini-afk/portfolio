@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tejasvini Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+}
+
+/* Navbar */
+header {
+    background: #4CAF50;
+    color: white;
+    padding: 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Sections */
+.section {
+    padding: 50px;
+    text-align: center;
+}
+
+/* Button */
+.btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Project Card */
+.card {
+    margin: 20px auto;
+    padding: 20px;
+    width: 260px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+/* Dark Mode */
+.dark {
+    background: #222;
+    color: white;
+}
+
+footer {
+    background: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>My Portfolio</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#project">Project</a></li>
+        </ul>
+        <button class="btn" onclick="darkMode()">🌙</button>
+    </nav>
+</header>
+
+<section id="home" class="section">
+    <h1>Hello, I am Tejasvini Barhate</h1>
+    <p>Frontend Developer</p>
+</section>
+
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p>I create simple websites using HTML, CSS and JavaScript.</p>
+</section>
+
+<section id="project" class="section">
+    <h2>My Project</h2>
+
+    <div class="card">
+        <h3>Simple Calculator</h3>
+        <p>A basic calculator using HTML, CSS and JavaScript.</p>
+        <button class="btn" onclick="projectClick()">View Project</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Tejasvini Barhate</p>
+</footer>
+
+<script>
+function projectClick() {
+    alert("Opening Simple Calculator Project");
+}
+
+function darkMode() {
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
